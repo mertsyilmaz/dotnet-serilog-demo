@@ -1,0 +1,43 @@
+# OS
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# Logs
+
+*.log
+
+# Temp
+
+temp/
+tmp/
+
+# Environment
+
+.env
+
+# Python
+
+__pycache__/
+
+# Diagram Tool Cache
+
+*.bak
+
+# Generated Files
+
+bin/
+obj/
+
+# Local Notes
+
+private-notes/
+
+# Node
+
+node_modules/
