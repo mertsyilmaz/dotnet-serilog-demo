@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Log dosyaları — commit edilmez
+logs/
+*.log
+
+# Environment
+.env
+appsettings.*.local.json
+
+# IDE
+.vs/
+.vscode/
+.idea/

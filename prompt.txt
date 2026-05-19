@@ -1,0 +1,29 @@
+Read the attached context files and continue the Backend Engineering Journey system deterministically.
+
+Follow the established roadmap, standards, repository strategy, and portfolio strategy exactly.
+
+Continue from the current active topic defined in PROJECT_PROGRESS.md.
+
+Before giving project creation steps, explicitly state:
+- repository type
+- exact local workspace path
+- solution structure
+- project structure
+
+Use Turkish for explanations and mentorship communication.
+
+Use English for:
+- code
+- class names
+- project names
+- folder names
+- commit messages
+- technical naming
+
+Prioritize concise implementation-focused guidance and production-grade engineering practices.
+
+------------------------------------------------------------------------------------------------------
+
+Update only the necessary dynamic context files based on the completed progress in this session.
+
+Do not modify stable documents unless architectural or roadmap changes are required.

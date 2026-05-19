@@ -1,3 +1,7 @@
+# Document Type
+
+Dynamic State Document
+
 # Current State
 
 Current Phase:

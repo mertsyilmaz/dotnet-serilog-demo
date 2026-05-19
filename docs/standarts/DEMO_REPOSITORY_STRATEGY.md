@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Purpose
 
 Define repository organization, repository types, naming conventions, and demo lifecycle standards.
@@ -231,3 +235,22 @@ Build a portfolio ecosystem demonstrating:
 - infrastructure awareness
 - architectural thinking
 - production-grade development practices
+
+# Local Workspace Placement Rules
+
+Standalone repositories must be created under:
+demos/standalone/{repository-name}
+
+Grouped playground repositories must be created under:
+demos/playgrounds/{repository-name}
+
+Archived demos must be moved under:
+demos/archived/{repository-name}
+
+Do not create demo repositories directly under the workspace root.
+
+Before creating a new demo repository, identify:
+- repository type
+- local workspace path
+- solution name
+- project names

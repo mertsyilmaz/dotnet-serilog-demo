@@ -1,3 +1,7 @@
+# Document Type
+
+Dynamic State Document
+
 # Purpose
 
 Track important technology selections, architectural reasoning, tradeoffs, and engineering decisions.

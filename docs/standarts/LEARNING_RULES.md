@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Purpose
 
 Define the learning methodology, engineering standards, and progression rules for the Backend Engineering Journey system.

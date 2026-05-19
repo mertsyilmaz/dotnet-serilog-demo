@@ -1,0 +1,6 @@
+@DotnetSerilogDemo.Api_HostAddress = http://localhost:5258
+
+GET {{DotnetSerilogDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

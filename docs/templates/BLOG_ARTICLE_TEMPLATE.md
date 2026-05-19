@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Article Title
 
 Technical article title.

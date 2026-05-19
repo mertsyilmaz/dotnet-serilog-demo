@@ -1,3 +1,7 @@
+# Document Type
+
+Dynamic State Document
+
 # Purpose
 
 Track relationships between technologies, architectural concepts, infrastructure components, engineering patterns, and future learning paths.

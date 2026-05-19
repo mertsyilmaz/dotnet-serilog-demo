@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Repository Structure Template
 
 # Purpose

@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Project Name
 
 Short project description.

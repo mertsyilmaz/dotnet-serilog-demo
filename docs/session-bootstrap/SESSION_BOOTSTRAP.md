@@ -1,3 +1,7 @@
+# Document Type
+
+Semi-Stable Roadmap Document
+
 # System Name
 
 Backend Engineering Journey
@@ -200,3 +204,37 @@ Potential future areas:
 - performance engineering
 - infrastructure automation
 - AI-assisted engineering workflows
+
+# Context Update Rules
+
+When updating documentation after a learning session:
+
+Only modify documents that require real state changes.
+
+Do not modify stable documents unless:
+- roadmap progression changes
+- architecture direction changes
+- repository strategy changes
+- portfolio strategy changes
+- engineering standards change
+
+Dynamic documents:
+- PROJECT_PROGRESS.md
+- FAILURE_AND_LESSONS.md
+- KNOWLEDGE_GRAPH.md
+- TECHNOLOGY_DECISIONS.md
+
+Stable documents:
+- LEARNING_RULES.md
+- DEMO_REPOSITORY_STRATEGY.md
+- CONTENT_AND_PORTFOLIO_STRATEGY.md
+
+Semi-stable documents:
+- BACKEND_ENGINEER_ROADMAP.md
+- SESSION_BOOTSTRAP.md
+
+Prefer minimal deterministic updates.
+
+Do not rewrite entire documents unnecessarily.
+
+Preserve established structure and formatting.

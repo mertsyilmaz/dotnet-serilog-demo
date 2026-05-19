@@ -1,3 +1,7 @@
+# Document Type
+
+Stable Core Document
+
 # Purpose
 
 Define the technical content creation system, portfolio integration workflow, and educational publishing standards.

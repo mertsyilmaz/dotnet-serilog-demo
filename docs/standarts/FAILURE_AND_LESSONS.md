@@ -1,3 +1,7 @@
+# Document Type
+
+Dynamic State Document
+
 # Purpose
 
 Track real engineering mistakes, debugging experiences, architectural problems, operational lessons, and implementation insights.
